@@ -64,15 +64,6 @@ location:   Montevideo, Uruguay (Remote-Ready 🌎)
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <a><img height="175em" src="https://github-readme-stats.vercel.app/api?username=MarianyMendoza&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" /></a>
-  <a><img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarianyMendoza&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" /></a>
-</div>
-
----
-
 ### 📫 Connect with Me
 
 <div align="center">
