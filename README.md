@@ -31,6 +31,7 @@ focus:      Turning raw data into reliable pipelines and actionable insights �
 experience: 3+ years in KPI reporting, data reconciliation, dashboards & automation
 languages:  Spanish (Native) • English (C1 Fluent)
 location:   Montevideo, Uruguay (Remote-Ready 🌎)
+```
 
 ---
 
