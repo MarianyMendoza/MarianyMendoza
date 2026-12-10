@@ -1,16 +1,25 @@
-## Hi there 👋
+<div align="center">
+  <img src="./banner.png" alt="Mariany Mendoza - Analytics Engineer" width="100%" />
+</div>
 
-<!--
-**MarianyMendoza/MarianyMendoza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+<div align="center">
+  <img src="https://img.shields.io/badge/📍_MONTEVIDEO,_UY-1a1b27?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/🎓_INDUSTRIAL_ENGINEER-1a1b27?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/🌎_EN_(C1)_|_ES_(NATIVE)-1a1b27?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/🏆_90+_PLATZI_CERTS-00B171?style=for-the-badge&logo=platzi&logoColor=white" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 `whoami`
+
+```yaml
+nombre:      Mariany Mendoza
+rol:         Analytics Engineer en formación | Data & BI Specialist
+formación:   Ingeniería Industrial (UNET)
+enfoque:     Transformar datos crudos en pipelines confiables e insights accionables 📊
+experiencia: KPIs, reconciliación de datos, dashboards y automatización
+idiomas:     Español (Nativo) • Inglés (C1 Fluido)
+ubicacion:   Montevideo, Uruguay (Remote-Ready 🌎)
